@@ -1,0 +1,257 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+	<head>
+		<title>조은정 | 전략마케팅 포트폴리오</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="조은정의 전략마케팅 프로젝트 포트폴리오. 통합 마케팅, 브랜드 전략, 사업·유통 전략과 실제 이미지·영상 결과물을 소개합니다." />
+		<link rel="stylesheet" href="template/html5up-strata/assets/css/main.css" />
+		<style>
+			body, input, select, textarea { font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+			#header .profile-monogram { display: inline-flex; width: 6.25em; height: 6.25em; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.5); border-radius: 100%; background: rgba(255,255,255,.08); color: #fff; font-family: Georgia,serif; font-size: 2em; }
+			#header h1 { font-size: 1.1em; line-height: 1.8em; }
+			#header h1 strong { font-size: 1.2em; }
+			#header .intro-note { margin-top: 1.5em; font-size: .86em; line-height: 1.8em; }
+			#header .header-contact { display: inline-block; margin-top: 1.5em; border-bottom: 1px dotted rgba(255,255,255,.4); color: rgba(255,255,255,.75); font-size: .85em; }
+			#footer .copyright { display: flex; flex-direction: column; align-items: flex-end; gap: .55em; }
+			#footer .copyright li { display: flex; justify-content: flex-end; gap: .85em; margin: 0; padding: 0; border: 0; line-height: 1.4em; white-space: nowrap; }
+			#footer .copyright .copyright-owner { margin-top: .2em; }
+			@media screen and (max-width: 980px) {
+				#footer .copyright { align-items: center; }
+				#footer .copyright li { justify-content: center; }
+			}
+			#portfolio-nav { position: fixed; z-index: 1000; top: 0; left: 0; display: flex; width: 100%; height: 60px; align-items: center; padding: 0 8px; background: #3b414b; }
+			#portfolio-nav .portfolio-nav-home { display: inline-flex; min-width: 100px; height: 44px; align-items: center; justify-content: center; gap: .45em; margin-right: 12px; padding: 0 12px; border: 0; border-radius: 4px; color: #f0f1f3; font-size: .92em; font-weight: 600; letter-spacing: .035em; white-space: nowrap; transition: background-color .2s, color .2s; }
+			#portfolio-nav .portfolio-nav-home svg { display: block; width: 1em; height: 1em; fill: currentColor; }
+			#portfolio-nav .portfolio-nav-home:hover, #portfolio-nav .portfolio-nav-home:focus-visible, #portfolio-nav .portfolio-nav-home[aria-current="location"] { background: #626a78; color: #fff !important; }
+			#portfolio-nav .portfolio-nav-top { display: inline-flex; min-width: 72px; height: 44px; align-items: center; justify-content: center; gap: .45em; margin-left: auto; padding: 0 12px; border: 0; border-radius: 4px; color: #f0f1f3; font-size: .92em; font-weight: 600; letter-spacing: .035em; white-space: nowrap; transition: background-color .2s, color .2s; }
+			#portfolio-nav .portfolio-nav-top svg { display: block; width: 1em; height: 1em; fill: currentColor; }
+			#portfolio-nav .portfolio-nav-top:hover, #portfolio-nav .portfolio-nav-top:focus-visible { background: #535b68; color: #fff !important; }
+			#portfolio-nav .portfolio-nav-tabs { display: flex; height: 44px; overflow: hidden; border: 1px solid #525964; border-radius: 4px; }
+			#portfolio-nav .portfolio-nav-tabs a { display: inline-flex; min-width: 110px; align-items: center; justify-content: center; padding: 0 20px; border: 0 !important; color: #f0f1f3; font-size: .92em; font-weight: 600; letter-spacing: .035em; white-space: nowrap; transition: background-color .2s, color .2s; }
+			#portfolio-nav .portfolio-nav-tabs a:hover, #portfolio-nav .portfolio-nav-tabs a:focus-visible { background: #535b68; color: #fff !important; }
+			#portfolio-nav .portfolio-nav-tabs a[aria-current="location"] { background: #626a78; color: #fff; }
+			#main { max-width: none; padding: calc(8em + 60px) 4em 4em; }
+			@media screen and (max-width: 1280px) {
+				#main { padding: calc(6em + 60px) 3em 3em; }
+			}
+			@media screen and (max-width: 980px) {
+				#main { padding: calc(6em + 60px) 4em; }
+			}
+			@media screen and (max-width: 736px) {
+				#main { padding: calc(2.25em + 54px) 1.5em .25em; }
+			}
+			#main > section h2 { letter-spacing: -.04em; }
+			#intro p { max-width: 58em; }
+			#intro .intro-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1em; margin-top: 2em; }
+			#intro .intro-stat { padding: 1em; border: 1px solid rgba(144,144,144,.25); }
+			#intro .intro-stat strong { display: block; color: #49bf9d; font-size: 1.55em; }
+			#intro .intro-stat span { color: #777; font-size: .75em; }
+			.portfolio-section { scroll-margin-top: 5em; }
+			.portfolio-section > header { margin-bottom: 1.75em; }
+			.portfolio-section > header h2 { margin-bottom: .35em; }
+			.portfolio-section > header p { max-width: 55em; font-size: .9em; }
+			.portfolio-section > header .section-result { margin-top: .6em; color: #555; }
+			.portfolio-section > header .section-result strong { color: #49bf9d; }
+			.project-group { margin: 2.5em 0 1em; padding-top: 1.5em; border-top: 1px solid rgba(144,144,144,.25); }
+			.project-group h3 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5em; margin: 0 0 1.1em; letter-spacing: -.035em; }
+			.project-group h3 small { color: #888; font-size: .65em; font-weight: 400; letter-spacing: .04em; }
+			.project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4em; }
+			.project-card { min-width: 0; margin: 0 0 1em; }
+			.project-card-link { display: flex; height: 100%; flex-direction: column; color: inherit; }
+			.project-card-link:hover, .project-card-link:focus-visible { border-bottom-color: rgba(144,144,144,.55); color: inherit !important; }
+			.project-card-link .image { position: relative; display: block; overflow: hidden; margin: 0 0 1em; aspect-ratio: 1.62; background: #253a32; }
+			.project-card-link .image img, .project-card-link .image video, .project-card-link .image iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
+			.project-card-link .image::before { position: absolute; z-index: 1; inset: 0; border-radius: .35em; background: rgba(0,0,0,.5); content: ""; opacity: 0; transition: opacity .2s ease-in-out; pointer-events: none; }
+			.project-card-link .image::after { position: absolute; z-index: 2; top: 50%; left: 50%; display: inline-block; padding: 0 1.5em; border: 3px solid rgba(255,255,255,.5); border-radius: .35em; color: #fff; content: "View"; font-size: .8em; line-height: 2.25em; opacity: 0; text-align: center; text-decoration: none; transform: translate(-50%,-50%); transition: opacity .2s ease-in-out; white-space: nowrap; pointer-events: none; }
+			.project-card-link .image iframe { pointer-events: none; }
+			.project-card-link:hover .image img, .project-card-link:hover .image video { transform: scale(1.035); }
+			.project-card-link:hover .image::before, .project-card-link:focus-visible .image::before, .project-card-link:hover .image::after, .project-card-link:focus-visible .image::after { opacity: 1; }
+			.project-card-link h4 { transition: color .2s ease; }
+			.project-card-link:hover h4, .project-card-link:focus-visible h4 { color: #49bf9d; font-weight: 700; }
+			.project-card-link .open-label { transition: color .2s ease; }
+			.project-card-link:hover .open-label, .project-card-link:focus-visible .open-label { color: #49bf9d; font-weight: 700; }
+			.project-placeholder { display: flex; aspect-ratio: 1.62; flex-direction: column; align-items: center; justify-content: center; gap: .5em; background: linear-gradient(145deg,#263c32,#111b17); color: rgba(255,255,255,.88); text-align: center; }
+			.project-placeholder strong { font-family: Georgia,serif; font-size: 2em; font-weight: 400; }
+			.project-placeholder span { color: rgba(255,255,255,.65); font-size: .7em; letter-spacing: .14em; text-transform: uppercase; }
+			.project-card h4 { margin: 0 0 .4em; font-size: 1em; letter-spacing: -.04em; }
+			.project-card .project-summary { flex: 1; margin: 0; color: #666; font-size: .78em; line-height: 1.65em; }
+			.project-card-footer { display: flex; align-items: center; justify-content: space-between; gap: .75em; margin-top: .8em; }
+			.project-card .asset-count, .project-card .open-label { color: #777; font-size: .7em; }
+			.project-card .asset-count { color: #999; font-weight: 600; }
+			.project-grid-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4em; }
+			.grid-coming-soon { grid-column: 1 / -1; padding: 1.5em; border: 1px dashed rgba(144,144,144,.4); color: #777; font-size: .85em; }
+			#career .career-list { list-style: none; margin: 0; padding: 0; }
+			#career .career-list li { padding: 1.25em 0; border-top: 1px solid rgba(144,144,144,.25); }
+			#career .career-list li:first-child { border-top: 0; padding-top: 0; }
+			#career .career-list li + li { position: relative; border-top: 0; }
+			#career .career-list li + li::before { position: absolute; top: 0; left: 0; width: 1cm; border-top: 1px solid rgba(144,144,144,.35); content: ""; }
+			#career .career-list h3 { margin-bottom: .35em; letter-spacing: -.035em; }
+			#career .career-list p { margin: 0; font-size: .88em; }
+			#career .career-block + .career-block { margin-top: 2.5em; padding-top: 1.75em; border-top: 1px solid rgba(144,144,144,.25); }
+			#career .career-block h2 { margin-bottom: .85em; }
+			#career .skills { display: flex; flex-wrap: wrap; gap: .5em; margin-top: 1.5em; }
+			#career .skills span { padding: .35em .75em; border: 1px solid rgba(144,144,144,.35); border-radius: 2em; color: #777; font-size: .75em; }
+			#contact .contact-form { margin: 0; }
+			#contact .contact-form .actions { margin: 1.5em 0 0; }
+			#contact .contact-form .actions li { padding-left: 0; }
+			#contact .contact-form input[type="submit"] { min-width: 13em; }
+			#contact .contact-note { margin: 0 0 1.5em; font-size: .9em; }
+			#contact .contact-details { margin: 0; padding: 0; list-style: none; }
+			#contact .contact-details li { display: flex; align-items: baseline; gap: .65em; margin: 0 0 .75em; }
+			#contact .contact-details li h3 { flex: 0 0 1.5em; margin: 0; }
+			#contact .contact-details li a { border-bottom: 0; }
+			@media screen and (max-width: 736px) {
+				#header .profile-monogram { width: 5em; height: 5em; }
+				#header .header-contact { margin-top: .75em; }
+			}
+			@media screen and (max-width: 980px) {
+				#intro .intro-stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+			}
+			@media screen and (max-width: 480px) {
+				#intro .intro-stats, .project-grid, .project-grid-list { grid-template-columns: 1fr; }
+				#portfolio-nav { height: 54px; padding: 0 6px; }
+				#portfolio-nav .portfolio-nav-home { min-width: 70px; height: 40px; margin-right: 4px; padding: 0 6px; font-size: .8em; letter-spacing: .02em; }
+				#portfolio-nav .portfolio-nav-tabs { height: 40px; flex: 1; }
+				#portfolio-nav .portfolio-nav-tabs a { min-width: 0; flex: 1; padding: 0 .3em; font-size: .8em; letter-spacing: .02em; }
+				#portfolio-nav .portfolio-nav-top { min-width: 54px; height: 40px; margin-left: 4px; padding: 0 6px; font-size: .8em; letter-spacing: .02em; }
+				#header { padding-top: 5em; }
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+		<nav id="portfolio-nav" aria-label="Portfolio sections">
+			<a class="portfolio-nav-home" href="#" aria-label="Home, page top" data-scroll-top>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.8 10.4a1 1 0 0 0 1.3 1.5l.9-.7V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1v-8.8l.9.7a1 1 0 1 0 1.3-1.5L12 3z"/></svg>
+				<span>Home</span>
+			</a>
+			<div class="portfolio-nav-tabs">
+				<a href="#integrated-marketing">Marketing</a>
+				<a href="#business-strategy">Strategy</a>
+				<a href="#brand-strategy">Branding</a>
+			</div>
+			<a class="portfolio-nav-top" href="#" aria-label="Top, page top" data-scroll-top>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 4 12l1.41 1.41L11 7.83V20h2V7.83l5.59 5.58L20 12z"/></svg>
+				<span>Top</span>
+			</a>
+		</nav>
+		<header id="header">
+			<div class="inner">
+				<span class="image avatar profile-monogram" aria-hidden="true">은</span>
+				<h1><strong>조은정</strong><br />전략마케팅 리더</h1>
+				<p class="intro-note">전략을 세우고,<br />브랜드 경험을 만들고,<br />측정 가능한 성과로 연결합니다.</p>
+				<a class="header-contact" href="tel:01039389100">010-3938-9100</a>
+			</div>
+			<footer id="footer">
+				<div class="inner">
+					<ul class="icons">
+						<li><a href="tel:01039389100" class="icon solid fa-mobile-alt" aria-label="전화하기 010-3938-9100"><span class="label">전화하기</span></a></li>
+						<li><a href="mailto:chosoar@gmail.com" class="icon solid fa-envelope" aria-label="이메일 보내기 chosoar@gmail.com"><span class="label">이메일 보내기</span></a></li>
+					</ul>
+					<ul class="copyright">
+						<li><span>Marketing Execution</span><span>Strategic Planning</span><span>Report Writing</span></li>
+						<li><span>Performance Management</span><span>Task &amp; Team Leadership</span></li>
+						<li class="copyright-owner">&copy; 조은정</li>
+					</ul>
+				</div>
+			</footer>
+		</header>
+
+		<div id="main">
+			<section id="intro">
+				<header class="major">
+					<h2>시장을 읽고, 전략을 설계하며,<br />실행을 성과로 연결합니다.</h2>
+				</header>
+				<p>동화기업 전략마케팅팀 팀장으로, 시장 분석, 사업전략 수립, 브랜드 전략 및 온오프라인 통합 마케팅을 총괄합니다.<br />데이터의 표면적인 해석을 넘어 사업 관점의 인사이트를 도출하고 실행 가능한 전략으로 구체화합니다.<br />전략 수립부터 마케팅 실행 및 성과관리까지 전 과정을 주도하며 실질적인 사업 성과로 연결하고 있습니다.</p>
+				<div class="intro-stats" aria-label="경력 요약 성과">
+					<div class="intro-stat"><strong>14년+</strong><span>전략·마케팅 경력</span></div>
+					<div class="intro-stat"><strong>4.6배</strong><span>팀장 부임 이후 온라인 마케팅 유입 확대</span></div>
+					<div class="intro-stat"><strong>1000건+</strong><span>유통 파트너와의 협업 콘텐츠 제작</span></div>
+					<div class="intro-stat"><strong>B2B2C</strong><span>대리점·소매점·소비자 전방위 고객 경험</span></div>
+					<div class="intro-stat"><strong>246%</strong><span>신제품 판매 실적 개선</span></div>
+					<div class="intro-stat"><strong>Strategy</strong><span>시장분석·전략과제·성과관리·경영진보고</span></div>
+				</div>
+			</section>
+
+			<section class="portfolio-section" id="integrated-marketing">
+				<header class="major">
+					<h2>Integrated Marketing Strategy &amp; Execution</h2>
+					<p>통합 마케팅 전략 수립부터 캠페인 실행, 채널 확장 및 성과관리까지의 주요 프로젝트를 소개합니다.</p>
+				</header>
+				<div class="project-grid-list" data-category="integrated-marketing"></div>
+			</section>
+
+			<section class="portfolio-section" id="business-strategy">
+				<header class="major">
+					<h2>Business &amp; Distribution Strategy</h2>
+					<p>시장·고객 데이터에 대한 심층 분석을 바탕으로 사업환경을 전망하고, 중장기 성장전략과 유통 경쟁력 강화 방안을 수립한 프로젝트를 소개합니다.</p>
+				</header>
+				<div class="project-grid-list" data-category="business-strategy"></div>
+			</section>
+
+			<section class="portfolio-section" id="brand-strategy">
+				<header class="major">
+					<h2>Brand Strategy &amp; Asset Management</h2>
+					<p>브랜드 아키텍처 및 아이덴티티 관리, 리브랜딩, 상표권 자산 관리, 슬로건과 제품별 USP 개발 등 브랜드 전략부터 실행까지 폭넓은 업무를 수행했습니다.</p>
+				</header>
+				<div class="project-grid-list" data-category="brand-strategy"></div>
+			</section>
+
+			<section id="career">
+				<div class="career-block">
+					<h2>Career</h2>
+					<ul class="career-list">
+						<li><h3>동화기업 건장재사업부 · 전략마케팅팀 팀장</h3><p>2012.07 — 현재 · 2023.10 팀장 부임</p><p>사업·유통 전략, 브랜드 관리, 통합 마케팅과 조직 운영·성과관리를 수행합니다.</p></li>
+					</ul>
+				</div>
+				<div class="career-block">
+					<h2>Education</h2>
+					<ul class="career-list">
+						<li><h3>뉴욕주립대학교 Stony Brook University</h3><p>2024.09 — 2025.12 · 기술경영 석사(MSTM)</p></li>
+						<li><h3>서울과학종합대학원대학교(aSSIST)</h3><p>2024.09 — 2026.02 · 경영전문석사(MBA), 기술경영 전공 · Stony Brook University 복수학위 과정</p></li>
+						<li><h3>서강대학교</h3><p>2010.03 — 2012.08 · 경제학 학사</p></li>
+					</ul>
+				</div>
+				<div class="career-block">
+					<h2>Core Skills</h2>
+					<div class="skills" aria-label="핵심 역량"><span>온·오프라인 IMC</span><span>전략 수립</span><span>유통·제휴 마케팅</span><span>경영진 보고</span><span>BSC·KPI 성과관리</span><span>조직 리더십</span><span>생성형 AI 활용</span></div>
+				</div>
+			</section>
+
+			<section id="contact">
+				<h2>Get In Touch</h2>
+				<p class="contact-note">메시지를 작성해 보내기를 누르면 기본 메일 앱에서 메일 초안이 열립니다.</p>
+				<div class="row">
+					<div class="col-8 col-12-small">
+						<form class="contact-form" id="contact-form">
+							<div class="row gtr-uniform gtr-50">
+								<div class="col-6 col-12-xsmall"><input type="text" name="name" id="contact-name" placeholder="Name" aria-label="이름" autocomplete="name" required /></div>
+								<div class="col-6 col-12-xsmall"><input type="email" name="email" id="contact-email" placeholder="Email" aria-label="이메일" autocomplete="email" required /></div>
+								<div class="col-12"><textarea name="message" id="contact-message" placeholder="Message" aria-label="메시지" rows="5" required></textarea></div>
+							</div>
+							<ul class="actions">
+								<li><input type="submit" value="Send Message" /></li>
+							</ul>
+						</form>
+					</div>
+					<div class="col-4 col-12-small">
+						<ul class="contact-details">
+							<li><h3 class="icon solid fa-mobile-alt"><span class="label">Phone</span></h3><a href="tel:01039389100">010-3938-9100</a></li>
+							<li><h3 class="icon solid fa-envelope"><span class="label">Email</span></h3><a href="mailto:chosoar@gmail.com">chosoar@gmail.com</a></li>
+							<li><h3 class="icon solid fa-map-marker-alt"><span class="label">Location</span></h3>서울특별시 영등포구</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+		</div>
+		<script src="template/html5up-strata/assets/js/jquery.min.js"></script>
+		<script src="template/html5up-strata/assets/js/jquery.poptrox.min.js"></script>
+		<script src="template/html5up-strata/assets/js/browser.min.js"></script>
+		<script src="template/html5up-strata/assets/js/breakpoints.min.js"></script>
+		<script src="template/html5up-strata/assets/js/util.js"></script>
+		<script src="template/html5up-strata/assets/js/main.js"></script>
+		<script src="contents-index.js"></script>
+		<script src="projects.js"></script>
+		<script src="portfolio.js"></script>
+	</body>
+</html>
